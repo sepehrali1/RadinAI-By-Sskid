@@ -1,0 +1,9 @@
+# local and tool artifacts
+.idea/
+*.iml
+.gradle/
+build/
+out/
+.DS_Store
+Thumbs.db
+*.log

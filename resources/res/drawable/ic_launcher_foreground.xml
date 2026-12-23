@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center"
+        android:height="66dp"
+        android:width="66dp"
+        android:drawable="@drawable/radin_panther_icon_1798013592005"/>
+</layer-list>

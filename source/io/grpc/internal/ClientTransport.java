@@ -1,0 +1,24 @@
+package io.grpc.internal;
+
+import io.grpc.CallOptions;
+import io.grpc.ClientStreamTracer;
+import io.grpc.InternalChannelz;
+import io.grpc.InternalInstrumented;
+import io.grpc.Metadata;
+import io.grpc.MethodDescriptor;
+import io.grpc.Status;
+import java.util.concurrent.Executor;
+
+/* JADX INFO: loaded from: classes6.dex */
+public interface ClientTransport extends InternalInstrumented<InternalChannelz.SocketStats> {
+
+    public interface PingCallback {
+        void onFailure(Status status);
+
+        void onSuccess(long j);
+    }
+
+    ClientStream newStream(MethodDescriptor<?, ?> methodDescriptor, Metadata metadata, CallOptions callOptions, ClientStreamTracer[] clientStreamTracerArr);
+
+    void ping(PingCallback pingCallback, Executor executor);
+}

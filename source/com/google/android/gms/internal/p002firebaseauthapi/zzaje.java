@@ -1,0 +1,11 @@
+package com.google.android.gms.internal.p002firebaseauthapi;
+
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+/* JADX INFO: compiled from: com.google.firebase:firebase-auth@@25.0.0 */
+/* JADX INFO: loaded from: classes4.dex */
+public interface zzaje {
+    String zza();
+
+    void zzc(TaskCompletionSource taskCompletionSource, zzaia zzaiaVar);
+}

@@ -1,0 +1,53 @@
+# Normalize text line endings on checkout, store as LF in the repo
+* text=auto eol=lf
+
+*.java       text eol=lf diff=java
+*.kt         text eol=lf
+*.xml        text eol=lf
+*.md         text eol=lf
+*.properties text eol=lf
+*.json       text eol=lf
+
+# Third-party decompiled libraries: keep in the repo, excluded from language stats
+source/android/**    linguist-vendored
+source/androidx/**   linguist-vendored
+source/coil/**       linguist-vendored
+source/dagger/**     linguist-vendored
+source/firebase/**   linguist-vendored
+source/io/**         linguist-vendored
+source/jakarta/**    linguist-vendored
+source/javax/**      linguist-vendored
+source/kotlin/**     linguist-vendored
+source/kotlinx/**    linguist-vendored
+source/okhttp3/**    linguist-vendored
+source/okio/**       linguist-vendored
+source/org/**        linguist-vendored
+source/retrofit2/**  linguist-vendored
+source/_COROUTINE/** linguist-vendored
+
+# Decoded Android resources: keep, do not count in language stats
+resources/** linguist-vendored
+
+# Binary assets
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.webp   binary
+*.gif    binary
+*.ttf    binary
+*.otf    binary
+*.woff   binary
+*.woff2  binary
+*.mp4    binary
+*.mp3    binary
+*.ogg    binary
+*.wav    binary
+*.dex    binary
+*.apk    binary
+*.zip    binary
+*.gz     binary
+*.jar    binary
+*.so     binary
+*.prof   binary
+*.profm  binary
+*.arsc   binary

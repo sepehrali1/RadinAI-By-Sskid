@@ -1,0 +1,12 @@
+package kotlin.jvm.internal;
+
+import androidx.compose.ui.tooling.preview.AndroidUiModes;
+import kotlin.Metadata;
+
+/* JADX INFO: compiled from: BoxingConstructorMarker.kt */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\b\u0001\u0018\u00002\u00020\u0001B\t\bB¢\u0006\u0004\b\u0002\u0010\u0003Ê\u0001\u0002\b\u0005¨\u0006\u0004"}, d2 = {"Lkotlin/jvm/internal/BoxingConstructorMarker;", "", "<init>", "()V", "kotlin-stdlib", "Lkotlin/PublishedApi;"}, k = 1, mv = {2, 4, 0}, xi = AndroidUiModes.UI_MODE_NIGHT_MASK)
+public final class BoxingConstructorMarker {
+    private BoxingConstructorMarker() {
+    }
+}

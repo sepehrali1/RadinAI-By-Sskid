@@ -1,0 +1,10 @@
+package androidx.compose.ui.unit.internal;
+
+import androidx.compose.ui.tooling.preview.AndroidUiModes;
+import kotlin.Metadata;
+
+/* JADX INFO: compiled from: JvmDefaultWithCompatibility.jvmAndAndroid.kt */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000\b\n\u0000\n\u0002\u0018\u0002\n\u0000*\f\b\u0000\u0010\u0000\"\u00020\u00012\u00020\u0001¨\u0006\u0002"}, d2 = {"JvmDefaultWithCompatibility", "Lkotlin/jvm/JvmDefaultWithCompatibility;", "ui-unit"}, k = 2, mv = {2, 1, 0}, xi = AndroidUiModes.UI_MODE_NIGHT_MASK)
+public final class JvmDefaultWithCompatibility_jvmAndAndroidKt {
+}

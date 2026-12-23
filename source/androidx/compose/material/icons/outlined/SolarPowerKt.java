@@ -1,0 +1,138 @@
+package androidx.compose.material.icons.outlined;
+
+import androidx.compose.material.icons.Icons;
+import androidx.compose.ui.graphics.Color;
+import androidx.compose.ui.graphics.SolidColor;
+import androidx.compose.ui.graphics.StrokeCap;
+import androidx.compose.ui.graphics.StrokeJoin;
+import androidx.compose.ui.graphics.vector.ImageVector;
+import androidx.compose.ui.graphics.vector.PathBuilder;
+import androidx.compose.ui.graphics.vector.VectorKt;
+import androidx.compose.ui.tooling.preview.AndroidUiModes;
+import androidx.compose.ui.unit.Dp;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: SolarPower.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(d1 = {"\u0000\u0010\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\"\u0010\u0010\u0000\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000\"\u0015\u0010\u0002\u001a\u00020\u0001*\u00020\u00038F¢\u0006\u0006\u001a\u0004\b\u0004\u0010\u0005¨\u0006\u0006"}, d2 = {"_solarPower", "Landroidx/compose/ui/graphics/vector/ImageVector;", "SolarPower", "Landroidx/compose/material/icons/Icons$Outlined;", "getSolarPower", "(Landroidx/compose/material/icons/Icons$Outlined;)Landroidx/compose/ui/graphics/vector/ImageVector;", "material-icons-extended_release"}, k = 2, mv = {1, 8, 0}, xi = AndroidUiModes.UI_MODE_NIGHT_MASK)
+public final class SolarPowerKt {
+    private static ImageVector _solarPower;
+
+    public static final ImageVector getSolarPower(Icons.Outlined outlined) {
+        ImageVector imageVector = _solarPower;
+        if (imageVector != null) {
+            Intrinsics.checkNotNull(imageVector);
+            return imageVector;
+        }
+        ImageVector.Builder builder = new ImageVector.Builder("Outlined.SolarPower", Dp.m8124constructorimpl(24.0f), Dp.m8124constructorimpl(24.0f), 24.0f, 24.0f, 0L, 0, false, 96, null);
+        int defaultFillType = VectorKt.getDefaultFillType();
+        SolidColor solidColor = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk8 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder = new PathBuilder();
+        pathBuilder.moveTo(20.0f, 12.0f);
+        pathBuilder.horizontalLineTo(4.0f);
+        pathBuilder.lineTo(2.0f, 22.0f);
+        pathBuilder.horizontalLineToRelative(20.0f);
+        pathBuilder.lineTo(20.0f, 12.0f);
+        pathBuilder.close();
+        pathBuilder.moveTo(18.36f, 14.0f);
+        pathBuilder.lineToRelative(0.4f, 2.0f);
+        pathBuilder.horizontalLineTo(13.0f);
+        pathBuilder.verticalLineToRelative(-2.0f);
+        pathBuilder.horizontalLineTo(18.36f);
+        pathBuilder.close();
+        pathBuilder.moveTo(11.0f, 14.0f);
+        pathBuilder.verticalLineToRelative(2.0f);
+        pathBuilder.horizontalLineTo(5.24f);
+        pathBuilder.lineToRelative(0.4f, -2.0f);
+        pathBuilder.horizontalLineTo(11.0f);
+        pathBuilder.close();
+        pathBuilder.moveTo(4.84f, 18.0f);
+        pathBuilder.horizontalLineTo(11.0f);
+        pathBuilder.verticalLineToRelative(2.0f);
+        pathBuilder.horizontalLineTo(4.44f);
+        pathBuilder.lineTo(4.84f, 18.0f);
+        pathBuilder.close();
+        pathBuilder.moveTo(13.0f, 20.0f);
+        pathBuilder.verticalLineToRelative(-2.0f);
+        pathBuilder.horizontalLineToRelative(6.16f);
+        pathBuilder.lineToRelative(0.4f, 2.0f);
+        pathBuilder.horizontalLineTo(13.0f);
+        pathBuilder.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder.getNodes(), defaultFillType, "", solidColor, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw, iM5696getBevelLxFBmk8, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType2 = VectorKt.getDefaultFillType();
+        SolidColor solidColor2 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw2 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk9 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder2 = new PathBuilder();
+        pathBuilder2.moveTo(11.0f, 8.0f);
+        pathBuilder2.horizontalLineToRelative(2.0f);
+        pathBuilder2.verticalLineToRelative(3.0f);
+        pathBuilder2.horizontalLineToRelative(-2.0f);
+        pathBuilder2.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder2.getNodes(), defaultFillType2, "", solidColor2, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw2, iM5696getBevelLxFBmk9, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType3 = VectorKt.getDefaultFillType();
+        SolidColor solidColor3 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw3 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk10 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder3 = new PathBuilder();
+        pathBuilder3.moveTo(15.764f, 7.205f);
+        pathBuilder3.lineToRelative(1.414f, -1.414f);
+        pathBuilder3.lineToRelative(2.121f, 2.121f);
+        pathBuilder3.lineToRelative(-1.414f, 1.414f);
+        pathBuilder3.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder3.getNodes(), defaultFillType3, "", solidColor3, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw3, iM5696getBevelLxFBmk10, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType4 = VectorKt.getDefaultFillType();
+        SolidColor solidColor4 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw4 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk11 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder4 = new PathBuilder();
+        pathBuilder4.moveTo(4.705f, 7.913f);
+        pathBuilder4.lineToRelative(2.121f, -2.121f);
+        pathBuilder4.lineToRelative(1.414f, 1.414f);
+        pathBuilder4.lineToRelative(-2.121f, 2.121f);
+        pathBuilder4.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder4.getNodes(), defaultFillType4, "", solidColor4, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw4, iM5696getBevelLxFBmk11, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType5 = VectorKt.getDefaultFillType();
+        SolidColor solidColor5 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw5 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk12 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder5 = new PathBuilder();
+        pathBuilder5.moveTo(3.0f, 2.0f);
+        pathBuilder5.horizontalLineToRelative(3.0f);
+        pathBuilder5.verticalLineToRelative(2.0f);
+        pathBuilder5.horizontalLineToRelative(-3.0f);
+        pathBuilder5.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder5.getNodes(), defaultFillType5, "", solidColor5, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw5, iM5696getBevelLxFBmk12, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType6 = VectorKt.getDefaultFillType();
+        SolidColor solidColor6 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw6 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk13 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder6 = new PathBuilder();
+        pathBuilder6.moveTo(18.0f, 2.0f);
+        pathBuilder6.horizontalLineToRelative(3.0f);
+        pathBuilder6.verticalLineToRelative(2.0f);
+        pathBuilder6.horizontalLineToRelative(-3.0f);
+        pathBuilder6.close();
+        ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder6.getNodes(), defaultFillType6, "", solidColor6, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw6, iM5696getBevelLxFBmk13, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null);
+        int defaultFillType7 = VectorKt.getDefaultFillType();
+        SolidColor solidColor7 = new SolidColor(Color.INSTANCE.m5338getBlack0d7_KjU(), null);
+        int iM5686getButtKaPHkGw7 = StrokeCap.INSTANCE.m5686getButtKaPHkGw();
+        int iM5696getBevelLxFBmk14 = StrokeJoin.INSTANCE.m5696getBevelLxFBmk8();
+        PathBuilder pathBuilder7 = new PathBuilder();
+        pathBuilder7.moveTo(12.0f, 7.0f);
+        pathBuilder7.curveToRelative(2.76f, 0.0f, 5.0f, -2.24f, 5.0f, -5.0f);
+        pathBuilder7.horizontalLineToRelative(-2.0f);
+        pathBuilder7.curveToRelative(0.0f, 1.65f, -1.35f, 3.0f, -3.0f, 3.0f);
+        pathBuilder7.reflectiveCurveTo(9.0f, 3.65f, 9.0f, 2.0f);
+        pathBuilder7.horizontalLineTo(7.0f);
+        pathBuilder7.curveTo(7.0f, 4.76f, 9.24f, 7.0f, 12.0f, 7.0f);
+        pathBuilder7.close();
+        ImageVector imageVectorBuild = ImageVector.Builder.m6043addPathoIyEayM$default(builder, pathBuilder7.getNodes(), defaultFillType7, "", solidColor7, 1.0f, null, 1.0f, 1.0f, iM5686getButtKaPHkGw7, iM5696getBevelLxFBmk14, 1.0f, 0.0f, 0.0f, 0.0f, 14336, null).build();
+        _solarPower = imageVectorBuild;
+        Intrinsics.checkNotNull(imageVectorBuild);
+        return imageVectorBuild;
+    }
+}
